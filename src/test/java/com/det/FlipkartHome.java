@@ -41,9 +41,9 @@ public class FlipkartHome {
 
 
         //second tab
-//        driver1.switchTo().newWindow(WindowType.TAB);
-//        driver1.get("https://www.amazon.in");
-//        driver1.quit();
+        driver1.switchTo().newWindow(WindowType.TAB);
+        driver1.get("https://www.amazon.in");
+        driver1.quit();
 
     }
 
